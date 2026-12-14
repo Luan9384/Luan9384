@@ -8,11 +8,21 @@ Gosto de aprender colocando a mão na massa: este perfil reúne meus estudos, pr
   <img src="assets/gatinho-digitando.gif" width="180" alt="Gatinho de fone digitando no computador">
 </p>
 
+<h3 align="center">Onde me encontrar</h3>
+
 <p align="center">
-  <a href="https://luan9384.github.io/">Portfólio</a> ·
-  <a href="https://github.com/Luan9384">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/luan-da-silva-camara-4247b4281/">LinkedIn</a> ·
-  <a href="mailto:dasilvacamaraluan@gmail.com">E-mail</a>
+  <a href="https://luan9384.github.io/">
+    <img src="https://img.shields.io/badge/PORTF%C3%93LIO-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
+  </a>
+  <a href="https://github.com/Luan9384">
+    <img src="https://img.shields.io/badge/GITHUB-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/luan-da-silva-camara-4247b4281/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:dasilvacamaraluan@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
 </p>
 
 ---
