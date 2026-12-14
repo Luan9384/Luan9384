@@ -1,16 +1,44 @@
-## Hi there 👋
+# Oi, eu sou o Luan! 👋
 
-<!--
-**Luan9384/Luan9384** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** na Universidade La Salle, interessado em desenvolvimento, tecnologia e na conexão entre software e automação.
 
-Here are some ideas to get you started:
+Gosto de aprender colocando a mão na massa: este perfil reúne meus estudos, projetos e experiências durante minha formação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="assets/gatinho-digitando.gif" width="180" alt="Gatinho de fone digitando no computador">
+</p>
+
+<p align="center">
+  <a href="https://luan9384.github.io/">Portfólio</a> ·
+  <a href="https://github.com/Luan9384">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/luan-da-silva-camara-4247b4281/">LinkedIn</a> ·
+  <a href="mailto:dasilvacamaraluan@gmail.com">E-mail</a>
+</p>
+
+---
+
+### 💻 Tecnologias e ferramentas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode,figma,mysql" alt="Tecnologias e ferramentas" />
+</p>
+
+Também tenho contato com **SQL, APIs, Power BI, Scrum, PMBOK, requisitos de software e UX/UI** em atividades acadêmicas e projetos.
+
+### 📌 Alguns projetos
+
+- **[Portfólio pessoal](https://luan9384.github.io/)** — meu espaço para reunir projetos e experiências.
+- **PIACA** — projeto acadêmico de apoio à compatibilidade para adoção de animais.
+- **Vitta** — fluxogramas e prototipação de um site no Figma.
+- **Transformar RS** — projeto de extensão com documentação e planejamento.
+
+### 📊 GitHub
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Luan9384&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luan9384&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas">
+</p>
+
+---
+
+<p align="center"><i>Um passo de cada vez, um projeto de cada vez.</i></p>
