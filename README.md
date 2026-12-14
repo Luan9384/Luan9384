@@ -32,6 +32,12 @@ Também tenho contato com **SQL, APIs, Power BI, Scrum, PMBOK, requisitos de sof
 - **Vitta** — fluxogramas e prototipação de um site no Figma.
 - **Transformar RS** — projeto de extensão com documentação e planejamento.
 
+### 🐍 Minhas contribuições
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Luan9384/Luan9384/output/github-contribution-grid-snake.svg" alt="Animação das contribuições do GitHub">
+</p>
+
 ### 📊 GitHub
 
 <p>
