@@ -1,7 +1,15 @@
+<h1 align="center">
+  👨‍💻 <span style="font-size: 48px;">Luan da Silva Camara</span>
+</h1>
 
-'Estudante de Engenharia de Software na Universidade La Salle, interessado em desenvolvimento, tecnologia e na conexão entre software e automação.
+<h3 align="center">
+  Software Engineering Student | Developer in Progress
+</h3>
+</p>
 
-Gosto de aprender na prática (este perfil reúne meus estudos, projetos e experiências durante minha formação).
+Estudante de Engenharia de Software na Universidade La Salle, interessado em desenvolvimento de software, tecnologia e construção de soluções digitais.
+
+Atualmente, estou expandindo meus conhecimentos em programação, desenvolvimento web, banco de dados e engenharia de software, buscando transformar o aprendizado em projetos práticos e experiências reais.
 
 <p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Luan9384&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
@@ -27,30 +35,46 @@ Gosto de aprender na prática (este perfil reúne meus estudos, projetos e exper
   <a href="mailto:dasilvacamaraluan@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
   </a>
+  <a href="https://wa.me/5551996441312" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
+</p>
+
+---
+</p>
+
+⚙️ Tecnologias e ferramentas
+
+Linguagens e desenvolvimento
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,cs" />
+</p>
+
+Banco de dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
+</p>
+
+Ferramentas e ambientes
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,figma,unity,vscode" />
+</p>
+
+Outros conhecimentos: Power BI, Red Hat, APIs, HTTP e fundamentos de Engenharia de Software.
 </p>
 
 ---
 
-### 💻 Tecnologias e ferramentas
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode,figma,mysql" alt="Tecnologias e ferramentas" />
 </p>
 
-Também tenho contato com **SQL, APIs, Power BI, Scrum, PMBOK, requisitos de software e UX/UI** em atividades acadêmicas e projetos.
-
-### 📌 Alguns projetos
-
-- **[Portfólio pessoal](https://luan9384.github.io/)** — meu espaço para reunir projetos e experiências.
-- **PIACA** — projeto acadêmico de apoio à compatibilidade para adoção de animais.
-- **Vitta** — fluxogramas e prototipação de um site no Figma.
-- **Transformar RS** — projeto de extensão com documentação e planejamento.
-
-### 🐍 Minhas contribuições
+🐍 Minhas contribuições
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Luan9384/Luan9384/output/github-contribution-grid-snake.svg" alt="Animação das contribuições do GitHub">
 </p>
 
 ---
-<p align="center"><i>Um passo de cada vez, um projeto de cada vez.</i></p>
+<p align="center"><i>Transformando conhecimento em código, ideias em projetos e desafios em aprendizado.</i></p>
