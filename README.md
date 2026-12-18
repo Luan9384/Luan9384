@@ -2,15 +2,17 @@
   👨‍💻 <span style="font-size: 48px;">Luan da Silva Camara</span>
 </h1>
 
-<h3 align="center">
+<p align="center">
   Software Engineering Student | Developer in Progress
-</h3>
 </p>
+</p>
+<br><br>
 
 Estudante de Engenharia de Software na Universidade La Salle, interessado em desenvolvimento de software, tecnologia e construção de soluções digitais.
 
 Atualmente, estou expandindo meus conhecimentos em programação, desenvolvimento web, banco de dados e engenharia de software, buscando transformar o aprendizado em projetos práticos e experiências reais.
 
+<br>
 <p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Luan9384&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luan9384&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas">
@@ -41,10 +43,10 @@ Atualmente, estou expandindo meus conhecimentos em programação, desenvolviment
 </p>
 
 ---
+
+<h3 align="center">⚙️ Tecnologias e ferramentas</h3>
 </p>
-
-⚙️ Tecnologias e ferramentas
-
+<br>
 Linguagens e desenvolvimento
 
 <p>
@@ -70,7 +72,7 @@ Outros conhecimentos: Power BI, Red Hat, APIs, HTTP e fundamentos de Engenharia 
 
 </p>
 
-🐍 Minhas contribuições
+<h3 align="center">Minhas Contribuições</h3>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Luan9384/Luan9384/output/github-contribution-grid-snake.svg" alt="Animação das contribuições do GitHub">
