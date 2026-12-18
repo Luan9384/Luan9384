@@ -1,8 +1,7 @@
-# Oi, eu sou o Luan! 👋
 
 Estudante de **Engenharia de Software** na Universidade La Salle, interessado em desenvolvimento, tecnologia e na conexão entre software e automação.
 
-Gosto de aprender colocando a mão na massa: este perfil reúne meus estudos, projetos e experiências durante minha formação.
+Gosto de aprender na prática (este perfil reúne meus estudos, projetos e experiências durante minha formação).
 
 <p align="center">
   <img src="assets/gatinho-digitando.gif" width="180" alt="Gatinho de fone digitando no computador">
