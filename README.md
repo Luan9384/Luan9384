@@ -1,10 +1,15 @@
 
-Estudante de **Engenharia de Software** na Universidade La Salle, interessado em desenvolvimento, tecnologia e na conexão entre software e automação.
+'Estudante de Engenharia de Software na Universidade La Salle, interessado em desenvolvimento, tecnologia e na conexão entre software e automação.
 
 Gosto de aprender na prática (este perfil reúne meus estudos, projetos e experiências durante minha formação).
 
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Luan9384&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luan9384&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas">
+</p>
+
 <p align="center">
-  <img src="assets/gatinho-digitando.gif" width="180" alt="Gatinho de fone digitando no computador">
+  <img src="https://raw.githubusercontent.com/Luan9384/Luan9384/main/assets/gatinho-digitando.gif" width="180" alt="Gatinho de fone digitando no computador">
 </p>
 
 <h3 align="center">Onde me encontrar</h3>
@@ -47,13 +52,5 @@ Também tenho contato com **SQL, APIs, Power BI, Scrum, PMBOK, requisitos de sof
   <img src="https://raw.githubusercontent.com/Luan9384/Luan9384/output/github-contribution-grid-snake.svg" alt="Animação das contribuições do GitHub">
 </p>
 
-### 📊 GitHub
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Luan9384&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luan9384&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas">
-</p>
-
 ---
-
 <p align="center"><i>Um passo de cada vez, um projeto de cada vez.</i></p>
