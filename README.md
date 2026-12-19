@@ -44,6 +44,7 @@ Atualmente, estou expandindo meus conhecimentos em programação, desenvolviment
 
 ---
 
+<br>
 <h3 align="center">⚙️ Tecnologias e ferramentas</h3>
 </p>
 <br>
@@ -67,16 +68,8 @@ Ferramentas e ambientes
 
 Outros conhecimentos: Power BI, Red Hat, APIs, HTTP e fundamentos de Engenharia de Software.
 </p>
+<br>
 
 ---
 
-</p>
-
-<h3 align="center">Minhas Contribuições</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Luan9384/Luan9384/output/github-contribution-grid-snake.svg" alt="Animação das contribuições do GitHub">
-</p>
-
----
 <p align="center"><i>Transformando conhecimento em código, ideias em projetos e desafios em aprendizado.</i></p>
