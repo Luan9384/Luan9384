@@ -8,7 +8,7 @@
 </p>
 <br><br>
 
-Estudante de Engenharia de Software na Universidade La Salle, interessado em desenvolvimento de software, tecnologia e construção de soluções digitais.
+Estudante de Engenharia de Software cursando 3º semestre na Universidade La Salle, interessado em desenvolvimento de software, tecnologia e construção de soluções digitais.
 
 Atualmente, estou expandindo meus conhecimentos em programação, desenvolvimento web, banco de dados e engenharia de software, buscando transformar o aprendizado em projetos práticos e experiências reais.
 
@@ -44,7 +44,6 @@ Atualmente, estou expandindo meus conhecimentos em programação, desenvolviment
 
 ---
 
-<br>
 <h3 align="center">⚙️ Tecnologias e ferramentas</h3>
 </p>
 <br>
